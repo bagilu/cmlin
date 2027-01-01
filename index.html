@@ -132,6 +132,20 @@ html[data-style="2"] .profile-portrait{width:100px}
 .profile-portrait,html[data-style="2"] .profile-portrait{width:82px}
 }
 
+
+/* Alternating topic backgrounds across both styles. */
+main > section,
+html[data-style="2"] main > section{background:#fff;color:var(--ink)}
+main > section:nth-of-type(even){background:#edf4f5}
+html[data-style="2"] main > section:nth-of-type(even){background:#eef3f7}
+.lab{border:0}
+.lab p,html[data-style="2"] .lab p{color:var(--muted)}
+.lab .eyebrow,html[data-style="2"] .lab .eyebrow{color:var(--teal)}
+.lab-list div{border-color:var(--line)}
+.lab-list small{color:var(--muted)}
+html[data-style="2"] .work{background:transparent}
+html[data-style="2"] .lab{border:0}
+
 </style></head><body><a class="skip" href="#main">跳至主要內容</a>
 <header><div class="wrap nav"><a class="brand" href="#home">林俊銘 <span>CHUN-MIN LIN · TZU CHI UNIVERSITY</span></a><button class="menu" aria-expanded="false" aria-controls="navigation">選單 ☰</button><nav id="navigation" aria-label="主要導覽"><a href="#research">研究</a><a href="#projects">教學與實作</a><a href="#publications">學術成果</a><a href="#about">關於我</a><a href="#lab">好玩實驗室</a><a href="#contact">聯絡</a></nav></div></header>
 <main id="main"><div class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">Research · Teaching · Digital Innovation</div><div class="identity">林俊銘 <span>Chun-Min Lin</span></div><h1>從問題出發，<br>讓知識成為實作。</h1><p>慈濟大學經營管理學系 助理教授<br>以資料庫、文字探勘與數位學習為基礎，探索科技如何支持教學、連結知識，並回應真實需求。</p><div class="hero-links"><a class="btn primary" href="#projects">探索教學與作品 <span>↗</span></a><a class="btn" href="#publications">閱讀研究成果 <span>→</span></a></div></div>
