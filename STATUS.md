@@ -1,6 +1,6 @@
 # Website status
 
-Version: 0.1.1 · 2027-01-01 (Taiwan)
+Version: 0.2.0 · 2027-01-01 (Taiwan)
 
 ## Implemented
 - Single-page responsive academic portfolio in research studio style C.
@@ -34,3 +34,14 @@ Version: 0.1.1 · 2027-01-01 (Taiwan)
 - Body line height 1.8 → 1.6; tightened headings, paragraphs, publication rows and timeline spacing.
 - Reduced header, hero, project cover and card heights/padding; preserved font sizes, content and links.
 - Static verification: all replacement targets matched; page content and scripts preserved except two inline spacing values. Browser visual verification remains pending.
+
+## 0.2.0 — Two selectable styles
+- Style 1 preserves compact navy/teal research studio design; remains first-visit default.
+- Style 2 is a white/gray/blue academic text layout inspired by Sarah Wiegreffe; modest name, no large hero art or project covers, compact lists and typography.
+- Same content, anchors and links for both styles. No fabricated updates or portraits.
+- Discreet footer buttons 1 / 2 with keyboard focus and aria-pressed state.
+- localStorage cmlin-style remembers choice. Storage failures do not block switching.
+- ?style=1 or ?style=2 overrides stored preference for preview; manual selection removes override without navigation.
+- Early head script applies theme before content renders.
+- Validated default, saved choice, URL override, invalid value, denied storage, both switching directions, aria-pressed, JS parsing, unique IDs and in-page links.
+- Visual browser verification remains pending environment support.
