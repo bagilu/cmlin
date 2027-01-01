@@ -1,6 +1,6 @@
 # Website status
 
-Version: 0.1.0 · 2027-01-01 (Taiwan)
+Version: 0.1.1 · 2027-01-01 (Taiwan)
 
 ## Implemented
 - Single-page responsive academic portfolio in research studio style C.
@@ -28,3 +28,9 @@ Version: 0.1.0 · 2027-01-01 (Taiwan)
 - HTML parsed; unique IDs; all in-page links resolve.
 - P102, P124, P125 project destinations returned HTTP 200.
 - Browser visual and mobile interaction verification pending runtime browser availability at initial push.
+
+## 0.1.1 — Compact layout
+- Reduced desktop section padding 78px → 44px and mobile 52px → 32px.
+- Body line height 1.8 → 1.6; tightened headings, paragraphs, publication rows and timeline spacing.
+- Reduced header, hero, project cover and card heights/padding; preserved font sizes, content and links.
+- Static verification: all replacement targets matched; page content and scripts preserved except two inline spacing values. Browser visual verification remains pending.
