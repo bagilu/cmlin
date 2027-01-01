@@ -1,6 +1,6 @@
 # Website status
 
-Version: 0.2.0 · 2027-01-01 (Taiwan)
+Version: 0.2.1 · 2027-01-01 (Taiwan)
 
 ## Implemented
 - Single-page responsive academic portfolio in research studio style C.
@@ -45,3 +45,10 @@ Version: 0.2.0 · 2027-01-01 (Taiwan)
 - Early head script applies theme before content renders.
 - Validated default, saved choice, URL override, invalid value, denied storage, both switching directions, aria-pressed, JS parsing, unique IDs and in-page links.
 - Visual browser verification remains pending environment support.
+
+## 0.2.1 — Official faculty portrait
+- Added assets/chun-min-lin.jpg, original 607x800 JPEG, from https://bm.tcu.edu.tw/wp-content/uploads/2026/11/member-486.jpg.
+- Source faculty listing https://bm.tcu.edu.tw/members/#fulltime identifies image as 林俊銘.
+- Portrait appears beside homepage introduction in both styles, with smaller sizes on mobile. Original aspect ratio and photo pixels preserved; no image synthesis or retouching.
+- Replaced abstract hero SVG with actual portrait. Theme switch and shared content retained.
+- Other faculty metadata not changed by this photo-only request.

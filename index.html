@@ -112,10 +112,30 @@ html[data-style="2"] .quick small{font-size:8px}
 html[data-style="2"] .lab-grid{gap:20px}
 }
 
+
+/* Official faculty portrait, kept at its original aspect ratio. */
+.profile-portrait{margin:0;justify-self:center;width:190px;max-width:100%}
+.profile-portrait img{display:block;width:100%;height:auto;aspect-ratio:607 / 800;border-radius:5px;border:1px solid #ffffff30}
+html[data-style="2"] .hero-grid{display:grid;grid-template-columns:1fr 150px;gap:32px;align-items:start}
+html[data-style="2"] .profile-portrait{width:150px;justify-self:end}
+html[data-style="2"] .profile-portrait img{border:1px solid var(--line);border-radius:4px}
+@media(max-width:650px){
+.hero-grid{grid-template-columns:minmax(0,1fr) 100px;gap:16px;align-items:start}
+.profile-portrait{width:100px;margin-top:5px;justify-self:end}
+.hero-grid h1{font-size:clamp(23px,5.5vw,31px)}
+.hero-grid .identity span{display:block;margin-left:0}
+html[data-style="2"] .hero-grid{grid-template-columns:minmax(0,1fr) 100px;gap:16px}
+html[data-style="2"] .profile-portrait{width:100px}
+}
+@media(max-width:390px){
+.hero-grid,html[data-style="2"] .hero-grid{grid-template-columns:minmax(0,1fr) 82px;gap:12px}
+.profile-portrait,html[data-style="2"] .profile-portrait{width:82px}
+}
+
 </style></head><body><a class="skip" href="#main">跳至主要內容</a>
 <header><div class="wrap nav"><a class="brand" href="#home">林俊銘 <span>CHUN-MIN LIN · TZU CHI UNIVERSITY</span></a><button class="menu" aria-expanded="false" aria-controls="navigation">選單 ☰</button><nav id="navigation" aria-label="主要導覽"><a href="#research">研究</a><a href="#projects">教學與實作</a><a href="#publications">學術成果</a><a href="#about">關於我</a><a href="#lab">好玩實驗室</a><a href="#contact">聯絡</a></nav></div></header>
 <main id="main"><div class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">Research · Teaching · Digital Innovation</div><div class="identity">林俊銘 <span>Chun-Min Lin</span></div><h1>從問題出發，<br>讓知識成為實作。</h1><p>慈濟大學經營管理學系 助理教授<br>以資料庫、文字探勘與數位學習為基礎，探索科技如何支持教學、連結知識，並回應真實需求。</p><div class="hero-links"><a class="btn primary" href="#projects">探索教學與作品 <span>↗</span></a><a class="btn" href="#publications">閱讀研究成果 <span>→</span></a></div></div>
-<svg class="graphic" viewBox="0 0 500 370" role="img" aria-label="資料節點與知識網絡的抽象示意"><defs><radialGradient id="glow"><stop stop-color="#2ab8b1" stop-opacity=".22"/><stop offset="1" stop-color="#2ab8b1" stop-opacity="0"/></radialGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#50717c" stroke-opacity=".25"/></pattern></defs><rect width="500" height="370" fill="url(#grid)"/><ellipse cx="270" cy="185" rx="240" ry="180" fill="url(#glow)"/><g stroke="#5cacae" stroke-width="1" opacity=".55"><path d="M40 255L130 110 230 205 295 68 400 140 452 265 330 300 230 205 130 110 85 300 230 205 400 140 330 300 295 68M40 255L230 205 452 265M130 110L295 68M85 300L330 300"/><circle cx="270" cy="185" r="128" fill="none"/><ellipse cx="270" cy="185" rx="68" ry="128" fill="none"/><ellipse cx="270" cy="185" rx="128" ry="45" fill="none"/></g><g fill="#a8e5d5"><circle cx="40" cy="255" r="4"/><circle cx="130" cy="110" r="6"/><circle cx="230" cy="205" r="8"/><circle cx="295" cy="68" r="5"/><circle cx="400" cy="140" r="6"/><circle cx="452" cy="265" r="4"/><circle cx="330" cy="300" r="5"/><circle cx="85" cy="300" r="4"/></g><g fill="#d9eeef" font-size="10" font-family="monospace" letter-spacing="2"><text x="82" y="86">LEARNING</text><text x="312" y="53">KNOWLEDGE</text><text x="250" y="233">CONNECTIONS</text><text x="359" y="325">PRACTICE</text></g></svg></div></div>
+<figure class="profile-portrait"><img src="assets/chun-min-lin.jpg" width="607" height="800" alt="林俊銘 Chun-Min Lin" decoding="async" fetchpriority="high"></figure></div></div>
 <div class="quick"><div class="wrap three"><a href="#research"><span class="n">01</span><div><strong>研究與探索</strong><small>RESEARCH</small></div><span class="arrow">→</span></a><a href="#projects"><span class="n">02</span><div><strong>教學與實作</strong><small>TEACHING & PRACTICE</small></div><span class="arrow">→</span></a><a href="#lab"><span class="n">03</span><div><strong>好玩實驗室</strong><small>LEARNING BY MAKING</small></div><span class="arrow">→</span></a></div></div>
 <section id="research"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Areas of inquiry</div><h2>研究，從真實問題開始</h2></div><p>將資料整理成知識，將技術轉化為工具，觀察人們如何在數位環境中學習與互動。</p></div><div class="three">
 <article class="card"><div class="icon">01 / DATA & KNOWLEDGE</div><h3>資料與知識系統</h3><p>關注資料庫規劃與開發、知識管理及文字探勘，探索資訊的組織方式與生成式 AI 帶來的改變。</p><div class="tags"><span class="tag">資料庫</span><span class="tag">知識管理</span><span class="tag">文字探勘</span></div></article>
