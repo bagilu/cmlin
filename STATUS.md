@@ -1,6 +1,6 @@
 # Website status
 
-Version: 0.2.1 · 2027-01-01 (Taiwan)
+Version: 0.2.2 · 2027-01-02 (Taiwan)
 
 ## Implemented
 - Single-page responsive academic portfolio in research studio style C.
@@ -52,3 +52,9 @@ Version: 0.2.1 · 2027-01-01 (Taiwan)
 - Portrait appears beside homepage introduction in both styles, with smaller sizes on mobile. Original aspect ratio and photo pixels preserved; no image synthesis or retouching.
 - Replaced abstract hero SVG with actual portrait. Theme switch and shared content retained.
 - Other faculty metadata not changed by this photo-only request.
+
+## 0.2.2 — Alternating topic backgrounds
+- All main sections alternate white / pale background: research white, projects pale, publications white, about pale, lab white, contact pale.
+- Style 1 tint #edf4f5; style 2 tint #eef3f7. Full-width backgrounds make topic boundaries visible without adding vertical spacing.
+- Lab text and borders adapted to light background. Style 2 project rows remain transparent to show their section tint.
+- Verified CSS-only change; content, portrait, navigation and switching scripts unchanged.
