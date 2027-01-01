@@ -2,7 +2,8 @@
 
 Personal professional website of 林俊銘 Chun-Min Lin, Tzu Chi University.
 
-- Use the research studio style: navy, teal, white, accessible typography. Keep the personal name modest in size.
+- Maintain both styles: style 1 is the compact navy/teal research studio; style 2 is the white/gray/blue text-first academic layout. Keep the personal name modest in size.
+- Preserve footer style buttons, local preference cmlin-style, URL previews ?style=1 / ?style=2, and shared content. First-visit default is style 1.
 - Read index.html and STATUS.md before editing. Preserve working content and deployment settings.
 - Source biographical facts from the owner's Google Sites bio and TCU Pure profile. Do not invent dates, authors, achievements, or portraits.
 - Repository is public. Publish only authorized public content; drafts/private storage are deferred.
